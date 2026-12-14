@@ -1,0 +1,170 @@
+/* Navbar */
+
+.navbar {
+    background-color: #1e293b;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+.favourite-count {
+    background-color: #ef4444;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: 6px;
+}
+
+/* Main Container */
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.container h1 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+/* Student Cards */
+
+.student-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.student-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.student-info h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.student-info p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Buttons */
+
+.student-card button {
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.add-btn {
+    background-color: #2563eb;
+}
+
+.add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.added-btn {
+    background-color: #16a34a;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+}
+
+.remove-btn {
+    background-color: #dc2626;
+}
+
+.remove-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Empty Message */
+
+.empty-message {
+    background-color: white;
+    padding: 50px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.empty-message h3 {
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+.empty-message p {
+    color: #64748b;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 900px) {
+    .student-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .navbar {
+        padding: 16px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .container {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .student-grid {
+        grid-template-columns: 1fr;
+    }
+}
