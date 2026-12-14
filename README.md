@@ -18,7 +18,7 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # Favourite Student List
 
-A responsive React application that allows users to view a list of students and manage their favourite students.
+A responsive React application that allows users to browse students and manage their favourite students in one place.
 
 ## Features
 
@@ -30,7 +30,7 @@ A responsive React application that allows users to view a list of students and 
 - Display the favourite student count in the navigation bar.
 - Navigate between pages using React Router.
 - Manage global state using React Context API and useContext.
-- Responsive design for desktop, tablet, and mobile screens.
+- Responsive design for desktop, tablet, and mobile devices.
 
 ## Technologies Used
 
@@ -46,66 +46,86 @@ A responsive React application that allows users to view a list of students and 
 ## Project Structure
 
 ```text
-src/
-├── components/
-│   └── Navbar.jsx
-├── context/
-│   ├── StudentContext.jsx
-│   └── StudentContextValue.jsx
-├── pages/
-│   ├── StudentList.jsx
-│   └── FavouriteStudents.jsx
-├── App.jsx
-├── App.css
-├── index.css
-└── main.jsx
+favourite-student-list/
+│
+├── src/
+│   ├── components/
+│   │   └── Navbar.jsx
+│   │
+│   ├── context/
+│   │   ├── StudentContext.jsx
+│   │   └── StudentContextValue.jsx
+│   │
+│   ├── pages/
+│   │   ├── StudentList.jsx
+│   │   └── FavouriteStudents.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── public/
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
 ```
 
 ## Installation and Setup
 
-1. Clone the repository:
+### 1. Clone the repository
 
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
+```bash
+git clone https://github.com/kbanupriya7/fav-studentlist.git
+```
 
-2. Navigate to the project folder:
+### 2. Navigate to the project folder
 
-   ```bash
-   cd favourite-student-list
-   ```
+```bash
+cd fav-studentlist
+```
 
-3. Install dependencies:
+### 3. Install dependencies
 
-   ```bash
-   npm install
-   ```
+```bash
+npm install
+```
 
-4. Start the development server:
+### 4. Start the development server
 
-   ```bash
-   npm run dev
-   ```
+```bash
+npm run dev
+```
 
-5. Open the local URL displayed in your terminal.
+### 5. Open the application
+
+Open the local URL displayed in your terminal.
 
 ## How It Works
 
-The application uses React Context API to share favourite student data across components without passing props manually through multiple levels.
+The application uses React Context API to share favourite student data across components without prop drilling.
 
 React Router DOM provides navigation between the Student List and Favourite Students pages.
+
+Users can add students to their favourites, view their selected students, and remove them whenever needed.
 
 ## Future Improvements
 
 - Add student search functionality.
 - Store favourite students using LocalStorage.
-- Add new students dynamically.
+- Allow users to add new students dynamically.
 
 ## Author
 
-Banupriya
+**Banupriya**
 
+<<<<<<< HEAD
 ---
 
 This project was created as part of my React learning journey.
 >>>>>>> 6d4cb2aa84dd65ada9b8543e5493257129a7f104
+=======
+Created as part of my React learning journey.
+>>>>>>> 907b7f9116e7657941f019f4b212a648c2a2a8d7
